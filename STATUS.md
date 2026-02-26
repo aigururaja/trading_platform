@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S13
+- Active Sprint: S14
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 138
+- Total Tests Passing: 146
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -24,7 +24,7 @@
 | S10 | tests/test_S10_ate_routing.m | DONE | 8/8 | 2026-02-25 |
 | S11 | tests/test_S11_ate_integration.m | DONE | 5/5 | 2026-02-25 |
 | S12 | tests/test_S12_core_dashboard.m | DONE | 6/6 | 2026-02-25 |
-| S13 | tests/test_S13_order_position_ui.m | PENDING | 0/8 | - |
+| S13 | tests/test_S13_order_position_ui.m | DONE | 8/8 | 2026-02-25 |
 | S14 | tests/test_S14_signal_suggestion_panel.m | PENDING | 0/6 | - |
 | S15 | tests/test_S15_trainer_trainee_ui.m | PENDING | 0/8 | - |
 | S16 | tests/test_S16_schwab_ibkr.m | PENDING | 0/6 | - |
@@ -91,3 +91,6 @@ tests/test_S11_ate_integration.m
 # S12 - Core Dashboard
 ui/ui_createDashboard.m, ui_priceChart.m, ui_watchlist.m, ui_providerSwitch.m,
 tests/test_S12_core_dashboard.m
+# S13 - Order & Position UI
+ui/ui_orderEntry.m, ui_confirmLive.m, ui_positionsTable.m,
+ui_equityCurve.m, ui_stopButton.m, tests/test_S13_order_position_ui.m
