@@ -1,0 +1,5 @@
+config/credentials.m
+profiles/
+logs/
+data/historical/
+.claude/settings.local.jason

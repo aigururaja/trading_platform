@@ -1,0 +1,46 @@
+# MATLAB Trading Platform — Development Status
+# ============================================
+# This file is updated by Claude after each sprint completion.
+# Paste this entire file to Claude when resuming a broken session.
+
+## Current State
+- Active Sprint: S02
+- Sprint Status: NOT STARTED
+- Last Updated: 2026-02-25
+- Total Tests Passing: 12
+
+## Sprint Completion Log
+| Sprint | Test File | Status | Tests | Date |
+|--------|-----------|--------|-------|------|
+| S01 | tests/test_S01_python_bridge.m | DONE | 12/12 | 2026-02-25 |
+| S02 | tests/test_S02_data_layer.m | PENDING | 0/8 | - |
+| S03 | tests/test_S03_user_management.m | PENDING | 0/20 | - |
+| S04 | tests/test_S04_broker_alpaca.m | PENDING | 0/7 | - |
+| S05 | tests/test_S05_technical_signals.m | PENDING | 0/12 | - |
+| S06 | tests/test_S06_stat_fundamental_signals.m | PENDING | 0/15 | - |
+| S07 | tests/test_S07_ml_macro_signals.m | PENDING | 0/12 | - |
+| S08 | tests/test_S08_strategy_combiner.m | PENDING | 0/10 | - |
+| S09 | tests/test_S09_ate_core.m | PENDING | 0/12 | - |
+| S10 | tests/test_S10_ate_routing.m | PENDING | 0/8 | - |
+| S11 | tests/test_S11_ate_integration.m | PENDING | 0/5 | - |
+| S12 | tests/test_S12_core_dashboard.m | PENDING | 0/6 | - |
+| S13 | tests/test_S13_order_position_ui.m | PENDING | 0/8 | - |
+| S14 | tests/test_S14_signal_suggestion_panel.m | PENDING | 0/6 | - |
+| S15 | tests/test_S15_trainer_trainee_ui.m | PENDING | 0/8 | - |
+| S16 | tests/test_S16_schwab_ibkr.m | PENDING | 0/6 | - |
+| S17 | tests/test_S17_tradier_etrade.m | PENDING | 0/6 | - |
+| S18 | tests/test_S18_portfolio_analytics.m | PENDING | 0/8 | - |
+| S19 | tests/test_S19_full_integration.m | PENDING | 0/12 | - |
+| S20 | tests/test_S20_performance.m | PENDING | 0/10 | - |
+| S21 | tests/test_S21_acceptance.m | PENDING | 0/12 | - |
+
+## Resume Command
+# If session breaks, start a new Claude Code session, navigate to project root,
+# and paste this entire STATUS.md content to Claude with the message:
+# 'Resume development. Here is my current STATUS.md: [paste contents]'
+
+## Files Created So Far
+# S01 - Python Bridge
+config/config.m, utils/pySetup.m, bridge/python/indicators.py,
+bridge/python/empyrical/__init__.py, bridge/pb_indicators.m,
+tests/test_S01_python_bridge.m, run_test.m
