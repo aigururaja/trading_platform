@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S08
+- Active Sprint: S09
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 97
+- Total Tests Passing: 107
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -19,7 +19,7 @@
 | S05 | tests/test_S05_technical_signals.m | DONE | 12/12 | 2026-02-25 |
 | S06 | tests/test_S06_stat_fundamental_signals.m | DONE | 15/15 | 2026-02-25 |
 | S07 | tests/test_S07_ml_macro_signals.m | DONE | 12/12 | 2026-02-25 |
-| S08 | tests/test_S08_strategy_combiner.m | PENDING | 0/10 | - |
+| S08 | tests/test_S08_strategy_combiner.m | DONE | 10/10 | 2026-02-25 |
 | S09 | tests/test_S09_ate_core.m | PENDING | 0/12 | - |
 | S10 | tests/test_S10_ate_routing.m | PENDING | 0/8 | - |
 | S11 | tests/test_S11_ate_integration.m | PENDING | 0/5 | - |
@@ -75,3 +75,7 @@ ml_mean_reversion_prob.m, ml_sentiment.m, ml_anomaly_detector.m,
 signals/macro/macro_interest_rate.m, macro_inflation.m,
 macro_gdp_growth.m, macro_unemployment.m,
 signals/sf_dispatch.m (updated), tests/test_S07_ml_macro_signals.m
+# S08 - Strategy Combiner
+strategy/strat_createStrategy.m, strat_combineSignals.m,
+strat_evaluate.m, strat_filterSignals.m,
+tests/test_S08_strategy_combiner.m
