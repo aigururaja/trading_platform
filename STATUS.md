@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S20
+- Active Sprint: S21
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-26
-- Total Tests Passing: 192
+- Total Tests Passing: 202
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -48,7 +48,8 @@ tests/test_S19_full_integration.m | PENDING | 0/6 | - |
 | S17 | tests/test_S17_tradier_etrade.m | DONE | 6/6 | 2026-02-26 |
 | S18 | tests/test_S18_portfolio_analytics.m | DONE | 8/8 | 2026-02-26 |
 | S19 | tests/test_S19_full_integration.m | DONE | 12/12 | 2026-02-26 |
-| S20 | tests/test_S20_performance.m | PENDING | 0/10 | - |
+| S20 | tests/test_S20_performance.m | DONE | 10/10 | 2026-02-26 |
+| S21 | tests/test_S21_acceptance.m | PENDING | 0/12 | - |
 
 ## Resume Command
 # If session breaks, start a new Claude Code session, navigate to project root,
@@ -110,3 +111,5 @@ tests/test_S12_core_dashboard.m
 # S13 - Order & Position UI
 ui/ui_orderEntry.m, ui_confirmLive.m, ui_positionsTable.m,
 ui_equityCurve.m, ui_stopButton.m, tests/test_S13_order_position_ui.m
+# S20 - Performance
+tests/test_S20_performance.m
