@@ -90,8 +90,14 @@ function [fig, h] = buildFigure(dash, options)
     h = struct();
 
     % --- Main Figure ---
+    % Size to 80% of screen, centered
+    screenSize = get(0, 'ScreenSize');
+    figW = round(screenSize(3) * 0.80);
+    figH = round(screenSize(4) * 0.75);
+    figX = round((screenSize(3) - figW) / 2);
+    figY = round((screenSize(4) - figH) / 2);
     fig = uifigure('Name', options.title, ...
-        'Position', [200 80 1460 840], ...
+        'Position', [figX figY figW figH], ...
         'Color', C.bg, 'Resize', 'on');
 
     mainGrid = uigridlayout(fig, [3 1], ...
@@ -250,8 +256,7 @@ function [fig, h] = buildFigure(dash, options)
     h.oeSubmit.Layout.Row = 6;
     h.oeSubmit.Layout.Column = [1 2];
 
-    % Wire up Place Order callback
-    h.oeSubmit.ButtonPushedFcn = @(~,~) onPlaceOrder(h, dash.profile);
+    % Note: Place Order callback is wired at the end of buildFigure
 
     % --- Positions Panel ---
     posPanel = uipanel(botGrid, ...
@@ -315,6 +320,9 @@ function [fig, h] = buildFigure(dash, options)
         'BackgroundColor', C.red, 'FontColor', 'white', ...
         'FontWeight', 'bold', 'FontSize', 12);
     h.stopBtn.Layout.Row = 6;
+
+    % Wire callbacks now that all handles exist
+    h.oeSubmit.ButtonPushedFcn = @(~,~) onPlaceOrder(fig, h);
 end
 
 
@@ -322,20 +330,19 @@ end
 %  CALLBACKS
 % =========================================================================
 
-function onPlaceOrder(h, profile)
+function onPlaceOrder(fig, h)
     symbol = h.oeSymbol.Value;
     side   = h.oeSide.Value;
     qty    = h.oeQty.Value;
     otype  = h.oeType.Value;
 
     if isempty(symbol) || qty <= 0
-        uialert(h.oeSymbol.Parent.Parent.Parent.Parent, ...
-            'Enter a valid symbol and quantity.', 'Invalid Order');
+        uialert(fig, 'Enter a valid symbol and quantity.', 'Invalid Order');
         return;
     end
 
-    msg = sprintf('Paper %s: %s %d shares of %s (%s)', ...
-        upper(side), upper(side), qty, upper(symbol), otype);
+    msg = sprintf('Paper %s: %d shares of %s (%s)', ...
+        upper(side), qty, upper(symbol), otype);
 
     % Add row to positions table
     curData = h.posTable.Data;
@@ -343,7 +350,7 @@ function onPlaceOrder(h, profile)
     h.posTable.Data = [curData; newRow];
     h.posSummary.Text = sprintf('%d open position(s)', size(h.posTable.Data, 1));
 
-    uialert(h.oeSymbol.Parent.Parent.Parent.Parent, msg, 'Order Placed');
+    uialert(fig, msg, 'Order Placed');
 end
 
 

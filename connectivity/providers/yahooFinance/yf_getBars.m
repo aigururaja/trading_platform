@@ -42,14 +42,17 @@ function bars = yf_getBars(symbol, startDate, endDate, interval, fixtureData)
                 'interval', interval));
 
             % Convert Python DataFrame to MATLAB struct
+            % Use to_numpy() to avoid brace indexing on DataFrame
+            % Column order from yfinance history(): Open, High, Low, Close, Volume, ...
             rawData = struct();
             rawData.dates = cellfun(@char, cell(py.list(pyDf.index.strftime('%Y-%m-%d'))), ...
                 'UniformOutput', false);
-            rawData.open   = double(py.numpy.array(pyDf{'Open'}.values));
-            rawData.high   = double(py.numpy.array(pyDf{'High'}.values));
-            rawData.low    = double(py.numpy.array(pyDf{'Low'}.values));
-            rawData.close  = double(py.numpy.array(pyDf{'Close'}.values));
-            rawData.volume = double(py.numpy.array(pyDf{'Volume'}.values));
+            npData = double(pyDf.to_numpy());
+            rawData.open   = npData(:, 1);
+            rawData.high   = npData(:, 2);
+            rawData.low    = npData(:, 3);
+            rawData.close  = npData(:, 4);
+            rawData.volume = npData(:, 5);
         catch ME
             error('yf_getBars:fetchError', 'Yahoo Finance fetch error: %s', ME.message);
         end

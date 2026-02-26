@@ -25,12 +25,12 @@ function quote = yf_getQuote(symbol, fixtureData)
         try
             yf = py.importlib.import_module('yfinance');
             ticker = yf.Ticker(symbol);
-            info = struct(ticker.info);
+            info = ticker.info;  % keep as Python dict — avoid struct() on keys like '52WeekChange'
             rawData = struct();
-            rawData.price     = double(info.currentPrice);
-            rawData.bid       = double(info.bid);
-            rawData.ask       = double(info.ask);
-            rawData.volume    = double(info.volume);
+            rawData.price     = double(py.float(info{'currentPrice'}));
+            rawData.bid       = double(py.float(info{'bid'}));
+            rawData.ask       = double(py.float(info{'ask'}));
+            rawData.volume    = double(py.float(info{'volume'}));
             rawData.timestamp = char(datetime('now', 'Format', 'yyyy-MM-dd''T''HH:mm:ss''Z'''));
         catch ME
             error('yf_getQuote:fetchError', 'Yahoo Finance quote error: %s', ME.message);
