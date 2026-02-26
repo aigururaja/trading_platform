@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S12
+- Active Sprint: S13
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 132
+- Total Tests Passing: 138
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -23,7 +23,7 @@
 | S09 | tests/test_S09_ate_core.m | DONE | 12/12 | 2026-02-25 |
 | S10 | tests/test_S10_ate_routing.m | DONE | 8/8 | 2026-02-25 |
 | S11 | tests/test_S11_ate_integration.m | DONE | 5/5 | 2026-02-25 |
-| S12 | tests/test_S12_core_dashboard.m | PENDING | 0/6 | - |
+| S12 | tests/test_S12_core_dashboard.m | DONE | 6/6 | 2026-02-25 |
 | S13 | tests/test_S13_order_position_ui.m | PENDING | 0/8 | - |
 | S14 | tests/test_S14_signal_suggestion_panel.m | PENDING | 0/6 | - |
 | S15 | tests/test_S15_trainer_trainee_ui.m | PENDING | 0/8 | - |
@@ -86,3 +86,8 @@ tests/test_S09_ate_core.m
 # S10 - ATE Routing
 ate/ate_routeOrder.m, ate_executeBar.m, ate_getTradeLog.m,
 ate_getStatus.m, tests/test_S10_ate_routing.m
+# S11 - ATE Integration
+tests/test_S11_ate_integration.m
+# S12 - Core Dashboard
+ui/ui_createDashboard.m, ui_priceChart.m, ui_watchlist.m, ui_providerSwitch.m,
+tests/test_S12_core_dashboard.m
