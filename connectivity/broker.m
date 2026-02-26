@@ -36,6 +36,10 @@ function result = broker(action, brokerName, profile, varargin)
                     result = schwab_placeOrder(orderSpec, marketPrice, mode, profile);
                 case 'ibkr'
                     result = ibkr_placeOrder(orderSpec, marketPrice, mode, profile);
+                case 'tradier'
+                    result = tradier_placeOrder(orderSpec, marketPrice, mode, profile);
+                case 'etrade'
+                    result = etrade_placeOrder(orderSpec, marketPrice, mode, profile);
                 otherwise
                     error('broker:unknownBroker', 'Unknown broker: %s', brokerName);
             end
@@ -45,7 +49,7 @@ function result = broker(action, brokerName, profile, varargin)
             switch lower(brokerName)
                 case 'alpaca'
                     result = alp_cancelOrder(orderId, mode);
-                case {'schwab', 'ibkr'}
+                case {'schwab', 'ibkr', 'tradier', 'etrade'}
                     result = struct('orderId', orderId, 'status', 'cancelled', ...
                         'broker', brokerName, 'mode', mode, ...
                         'timestamp', datestr(now, 'yyyy-mm-dd HH:MM:SS'));
@@ -61,6 +65,10 @@ function result = broker(action, brokerName, profile, varargin)
                     result = schwab_getAccount(mode, profile);
                 case 'ibkr'
                     result = ibkr_getAccount(mode, profile);
+                case 'tradier'
+                    result = tradier_getAccount(mode, profile);
+                case 'etrade'
+                    result = etrade_getAccount(mode, profile);
                 otherwise
                     error('broker:unknownBroker', 'Unknown broker: %s', brokerName);
             end
