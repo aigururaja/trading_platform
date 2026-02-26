@@ -1,0 +1,11 @@
+numpy
+pandas
+pandas-ta
+scikit-learn
+scipy
+backtrader
+requests
+yfinance
+websocket-client
+finnhub-python
+joblib

@@ -3,3 +3,4 @@ profiles/
 logs/
 data/historical/
 .claude/settings.local.jason
+config/local_config.m
