@@ -4,17 +4,17 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S03
+- Active Sprint: S04
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 28
+- Total Tests Passing: 50
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
 |--------|-----------|--------|-------|------|
 | S01 | tests/test_S01_python_bridge.m | DONE | 12/12 | 2026-02-25 |
 | S02 | tests/test_S02_data_layer.m | DONE | 16/16 | 2026-02-25 |
-| S03 | tests/test_S03_user_management.m | PENDING | 0/20 | - |
+| S03 | tests/test_S03_user_management.m | DONE | 22/22 | 2026-02-25 |
 | S04 | tests/test_S04_broker_alpaca.m | PENDING | 0/7 | - |
 | S05 | tests/test_S05_technical_signals.m | PENDING | 0/12 | - |
 | S06 | tests/test_S06_stat_fundamental_signals.m | PENDING | 0/15 | - |
@@ -49,3 +49,8 @@ utils/httpGet.m, utils/httpPost.m, connectivity/dataProvider.m,
 connectivity/providers/yahooFinance/yf_getBars.m, yf_getQuote.m,
 connectivity/providers/alpaca/alp_getBars.m, alp_getQuote.m, alp_wsSubscribe.m,
 tests/test_S02_data_layer.m, tests/fixtures/
+# S03 - User Management & Paper Sim
+user_mgmt/um_createProfile.m, um_saveProfile.m, um_loadProfile.m,
+user_mgmt/um_isAllowed.m, user_mgmt/riskLimits_check.m,
+paper_sim/psim_fill.m, psim_portfolio.m, psim_pnl.m,
+tests/test_S03_user_management.m
