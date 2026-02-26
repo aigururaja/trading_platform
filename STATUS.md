@@ -4,16 +4,16 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S02
+- Active Sprint: S03
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 12
+- Total Tests Passing: 28
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
 |--------|-----------|--------|-------|------|
 | S01 | tests/test_S01_python_bridge.m | DONE | 12/12 | 2026-02-25 |
-| S02 | tests/test_S02_data_layer.m | PENDING | 0/8 | - |
+| S02 | tests/test_S02_data_layer.m | DONE | 16/16 | 2026-02-25 |
 | S03 | tests/test_S03_user_management.m | PENDING | 0/20 | - |
 | S04 | tests/test_S04_broker_alpaca.m | PENDING | 0/7 | - |
 | S05 | tests/test_S05_technical_signals.m | PENDING | 0/12 | - |
@@ -44,3 +44,8 @@
 config/config.m, utils/pySetup.m, bridge/python/indicators.py,
 bridge/python/empyrical/__init__.py, bridge/pb_indicators.m,
 tests/test_S01_python_bridge.m, run_test.m
+# S02 - Data Layer
+utils/httpGet.m, utils/httpPost.m, connectivity/dataProvider.m,
+connectivity/providers/yahooFinance/yf_getBars.m, yf_getQuote.m,
+connectivity/providers/alpaca/alp_getBars.m, alp_getQuote.m, alp_wsSubscribe.m,
+tests/test_S02_data_layer.m, tests/fixtures/
