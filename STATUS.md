@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S05
+- Active Sprint: S06
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 58
+- Total Tests Passing: 70
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -16,7 +16,7 @@
 | S02 | tests/test_S02_data_layer.m | DONE | 16/16 | 2026-02-25 |
 | S03 | tests/test_S03_user_management.m | DONE | 22/22 | 2026-02-25 |
 | S04 | tests/test_S04_broker_alpaca.m | DONE | 8/8 | 2026-02-25 |
-| S05 | tests/test_S05_technical_signals.m | PENDING | 0/12 | - |
+| S05 | tests/test_S05_technical_signals.m | DONE | 12/12 | 2026-02-25 |
 | S06 | tests/test_S06_stat_fundamental_signals.m | PENDING | 0/15 | - |
 | S07 | tests/test_S07_ml_macro_signals.m | PENDING | 0/12 | - |
 | S08 | tests/test_S08_strategy_combiner.m | PENDING | 0/10 | - |
@@ -57,3 +57,9 @@ tests/test_S03_user_management.m
 # S04 - Broker Alpaca
 connectivity/broker.m, connectivity/brokers/alpaca/alp_placeOrder.m,
 alp_cancelOrder.m, alp_getAccount.m, tests/test_S04_broker_alpaca.m
+# S05 - Technical Signals
+signals/makeSignal.m, signals/sf_dispatch.m,
+signals/technical/tech_sma_cross.m, tech_rsi.m, tech_macd.m,
+tech_bollinger.m, tech_stochastic.m, tech_adx.m, tech_obv.m,
+tech_mfi.m, tech_atr.m, tech_vwap.m,
+tests/test_S05_technical_signals.m
