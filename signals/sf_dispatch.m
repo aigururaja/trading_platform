@@ -2,7 +2,7 @@ function signal = sf_dispatch(signalName, indicators, prevIndicators, symbol)
 % SF_DISPATCH Signal factory dispatcher
 %
 % Description:
-%   Routes a signal name to the correct tech_*, stat_*, or fund_* module.
+%   Routes a signal name to the correct tech_*, stat_*, fund_*, ml_*, or macro_* module.
 %
 % Inputs:
 %   signalName     - char, one of the supported signal names
@@ -61,6 +61,26 @@ function signal = sf_dispatch(signalName, indicators, prevIndicators, symbol)
             signal = fund_book_value(indicators, prevIndicators, symbol);
         case 'fund_revenue_growth'
             signal = fund_revenue_growth(indicators, prevIndicators, symbol);
+        % --- ML signals ---
+        case 'ml_trend_classifier'
+            signal = ml_trend_classifier(indicators, prevIndicators, symbol);
+        case 'ml_volatility_regime'
+            signal = ml_volatility_regime(indicators, prevIndicators, symbol);
+        case 'ml_mean_reversion_prob'
+            signal = ml_mean_reversion_prob(indicators, prevIndicators, symbol);
+        case 'ml_sentiment'
+            signal = ml_sentiment(indicators, prevIndicators, symbol);
+        case 'ml_anomaly_detector'
+            signal = ml_anomaly_detector(indicators, prevIndicators, symbol);
+        % --- Macro signals ---
+        case 'macro_interest_rate'
+            signal = macro_interest_rate(indicators, prevIndicators, symbol);
+        case 'macro_inflation'
+            signal = macro_inflation(indicators, prevIndicators, symbol);
+        case 'macro_gdp_growth'
+            signal = macro_gdp_growth(indicators, prevIndicators, symbol);
+        case 'macro_unemployment'
+            signal = macro_unemployment(indicators, prevIndicators, symbol);
         otherwise
             error('sf_dispatch:unknownSignal', ...
                   'Unknown signal name: %s', signalName);
