@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S15
+- Active Sprint: S16
 - Sprint Status: NOT STARTED
 - Last Updated: 2026-02-25
-- Total Tests Passing: 152
+- Total Tests Passing: 160
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -25,14 +25,16 @@
 | S11 | tests/test_S11_ate_integration.m | DONE | 5/5 | 2026-02-25 |
 | S12 | tests/test_S12_core_dashboard.m | DONE | 6/6 | 2026-02-25 |
 | S13 | tests/test_S13_order_position_ui.m | DONE | 8/8 | 2026-02-25 |
-| S14 | tests/test_S14_signal_suggestion_panel.m | DONE | 6/6 | 2026-02-25 |
-| S15 | tests/test_S15_trainer_trainee_ui.m | PENDING | 0/8 | - |
+| S14 | tests/test_S14_signal_suggestion_panel.m
+# S15 - Trainer & Trainee UI
+ui/ui_trainerDashboard.m, ui_traineeDashboard.m, ui_learningMode.m,
+ui_approvalQueue.m, tests/test_S15_trainer_trainee_ui.m | PENDING | 0/6 | - |
+| S15 | tests/test_S15_trainer_trainee_ui.m | DONE | 8/8 | 2026-02-25 |
 | S16 | tests/test_S16_schwab_ibkr.m | PENDING | 0/6 | - |
 | S17 | tests/test_S17_tradier_etrade.m | PENDING | 0/6 | - |
 | S18 | tests/test_S18_portfolio_analytics.m | PENDING | 0/8 | - |
 | S19 | tests/test_S19_full_integration.m | PENDING | 0/12 | - |
 | S20 | tests/test_S20_performance.m | PENDING | 0/10 | - |
-| S21 | tests/test_S21_acceptance.m | PENDING | 0/12 | - |
 
 ## Resume Command
 # If session breaks, start a new Claude Code session, navigate to project root,
@@ -94,6 +96,3 @@ tests/test_S12_core_dashboard.m
 # S13 - Order & Position UI
 ui/ui_orderEntry.m, ui_confirmLive.m, ui_positionsTable.m,
 ui_equityCurve.m, ui_stopButton.m, tests/test_S13_order_position_ui.m
-# S14 - Signal Suggestion Panel
-ui/ui_signalPanel.m, ui_signalQuality.m, ui_sendToATE.m,
-tests/test_S14_signal_suggestion_panel.m
