@@ -4,10 +4,10 @@
 # Paste this entire file to Claude when resuming a broken session.
 
 ## Current State
-- Active Sprint: S16
+- Active Sprint: S17
 - Sprint Status: NOT STARTED
-- Last Updated: 2026-02-25
-- Total Tests Passing: 160
+- Last Updated: 2026-02-26
+- Total Tests Passing: 166
 
 ## Sprint Completion Log
 | Sprint | Test File | Status | Tests | Date |
@@ -28,9 +28,13 @@
 | S14 | tests/test_S14_signal_suggestion_panel.m
 # S15 - Trainer & Trainee UI
 ui/ui_trainerDashboard.m, ui_traineeDashboard.m, ui_learningMode.m,
-ui_approvalQueue.m, tests/test_S15_trainer_trainee_ui.m | PENDING | 0/6 | - |
+ui_approvalQueue.m, tests/test_S15_trainer_trainee_ui.m
+# S16 - Schwab & IBKR Brokers
+connectivity/brokers/schwab/schwab_placeOrder.m, schwab_getAccount.m,
+connectivity/brokers/ibkr/ibkr_placeOrder.m, ibkr_getAccount.m,
+connectivity/broker.m (updated), tests/test_S16_schwab_ibkr.m | PENDING | 0/6 | - |
 | S15 | tests/test_S15_trainer_trainee_ui.m | DONE | 8/8 | 2026-02-25 |
-| S16 | tests/test_S16_schwab_ibkr.m | PENDING | 0/6 | - |
+| S16 | tests/test_S16_schwab_ibkr.m | DONE | 6/6 | 2026-02-26 |
 | S17 | tests/test_S17_tradier_etrade.m | PENDING | 0/6 | - |
 | S18 | tests/test_S18_portfolio_analytics.m | PENDING | 0/8 | - |
 | S19 | tests/test_S19_full_integration.m | PENDING | 0/12 | - |
